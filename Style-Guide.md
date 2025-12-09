@@ -1,8 +1,6 @@
-# Style Guide
-
 This document lays out the styles to be used when contributing to this project. Pull requests must adhere to these styles or they will not be accepted.
 
-## Variable Naming
+# Variable Naming
 Member variables must be prefixed with `m_`<br>
 Pointer variables must be prefixed with `p`<br>
 Reference variables must be prefixed with `r`<br>
@@ -16,7 +14,7 @@ e.g. `firstSecondThird`<br>
 
 Boolean variables should be prefixed with `is` or `can`, which ever makes the most sense<br>
 
-## Function Naming
+# Function Naming
 Function names should have all words capitalised e.g. `FirstSecondThird()`<br>
 
 ## Other Misc Naming
@@ -25,7 +23,7 @@ Struct names should be prefixed with `S`<br>
 Enum names should be prefixed with `E`<br>
 Aliase names should be prefixed with `T`<br>
 
-## Line Length
+# Line Length
 Try to maintain reasonable line length, if a line becomes too long but the expression can't be split into const variables and re-combined you should break the expression onto a new line at a reasonable point and increase its indentation level, subsequent breaks need not increase indentation again except for readability (at the writer's discretion) e.g.<br>
 `if ((condition1 && condition2) && (condition3 || condition4) || (condition5 || condition6))`<br>
 should become<br>
@@ -36,7 +34,7 @@ if ((condition1 && condition2)
 ```
 You should apply these rules similarly to function calls, though if a function call becomes sufficiently long, the parameters should be turned into a struct.
 
-## Indentation
+# Indentation
 New scopes must always have their indent level increased.<br>
 Indent level must use **Tab** characters for the start of line, but after code has been written white space must be **Space** characters e.g.<br>
 ```
@@ -45,7 +43,7 @@ Indent level must use **Tab** characters for the start of line, but after code h
 <tab>int ab  = 3;
 ```
 
-## Curly Brackets
+# Curly Brackets
 Curly brackets should always be on new lines with 2 exceptions:<br>
 1. Very short function implementations in header files.<br>
 2. Switch case statements should be of the form:<br>
@@ -69,7 +67,7 @@ default:
 }
 ```
 
-## Include Ordering
+# Include Ordering
 The includes at the top of header files should be ordered and spaced as such<br>
 ```
 #include "header for this cpp.h"
@@ -86,7 +84,7 @@ Each include should be followed by a comment with a list objects the header was 
 `<ITokeniser.h> // for ITokensier`<br>
 All of these comments should be spaced to align using **space** characters **not tabs**<br>
 
-## Macros
+# Macros
 Macro definitions should be placed immediately after includes<br>
 if a `#define` has a matching `#undef`, the undef should comment the defintion being removed as such:<br>
 ```
@@ -101,7 +99,7 @@ Forward declarations should be placed immediately after macros.<br>
 If the forward declaration requires namespaces they should be on a single line e.g.<br>
 `namespace a { namespace b { struct SExample; }}`<br>
 
-## Constructors
+# Constructors
 If you have more than one member initialiser on a constructor, they should be placed on independent lines for readability:<br>
 ```
 Class(int var1, int var2, int var3)
@@ -112,5 +110,5 @@ Class(int var1, int var2, int var3)
 }
 ```
 
-## Auto Usage
+# Auto Usage
 Usage of the `auto` keyword should be avoided unless strictly necessary or otherwise unreasonable e.g. structured bindings. (note almost anywhere a type is unreasonably long can be addressed with an alias)
