@@ -94,7 +94,7 @@ if a `#define` has a matching `#undef`, the undef should comment the defintion b
 ```
 Similar rules apply to namespaces
 
-## Forward Declarations
+# Forward Declarations
 Forward declarations should be placed immediately after macros.<br>
 If the forward declaration requires namespaces they should be on a single line e.g.<br>
 `namespace a { namespace b { struct SExample; }}`<br>
