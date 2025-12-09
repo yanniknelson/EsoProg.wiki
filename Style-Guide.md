@@ -19,13 +19,13 @@ Boolean variables should be prefixed with `is` or `can`, which ever makes the mo
 ## Function Naming
 Function names should have all words capitalised e.g. `FirstSecondThird()`<br>
 
-# Other Misc Naming
+## Other Misc Naming
 Class names should be prefixed with `C`<br>
 Struct names should be prefixed with `S`<br>
 Enum names should be prefixed with `E`<br>
 Aliase names should be prefixed with `T`<br>
 
-# Line Length
+## Line Length
 Try to maintain reasonable line length, if a line becomes too long but the expression can't be split into const variables and re-combined you should break the expression onto a new line at a reasonable point and increase its indentation level, subsequent breaks need not increase indentation again except for readability (at the writer's discretion) e.g.<br>
 `if ((condition1 && condition2) && (condition3 || condition4) || (condition5 || condition6))`<br>
 should become<br>
@@ -36,7 +36,7 @@ if ((condition1 && condition2)
 ```
 You should apply these rules similarly to function calls, though if a function call becomes sufficiently long, the parameters should be turned into a struct.
 
-# Indentation
+## Indentation
 New scopes must always have their indent level increased.<br>
 Indent level must use **Tab** characters for the start of line, but after code has been written white space must be **Space** characters e.g.<br>
 ```
@@ -45,7 +45,7 @@ Indent level must use **Tab** characters for the start of line, but after code h
 <tab>int ab  = 3;
 ```
 
-# Curly Brackets
+## Curly Brackets
 Curly brackets should always be on new lines with 2 exceptions:<br>
 1. Very short function implementations in header files.<br>
 2. Switch case statements should be of the form:<br>
