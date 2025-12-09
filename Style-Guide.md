@@ -69,7 +69,7 @@ default:
 }
 ```
 
-# Include Ordering
+## Include Ordering
 The includes at the top of header files should be ordered and spaced as such<br>
 ```
 #include "header for this cpp.h"
