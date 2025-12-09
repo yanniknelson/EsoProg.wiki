@@ -91,7 +91,7 @@ if a `#define` has a matching `#undef`, the undef should comment the defintion b
 #define MACRO
     code
 #undef // ~MACRO
-```<br>
+```
 Similar rules apply to namespaces
 
 ## Forward Declarations
