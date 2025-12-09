@@ -17,7 +17,7 @@ Boolean variables should be prefixed with `is` or `can`, which ever makes the mo
 # Function Naming
 Function names should have all words capitalised e.g. `FirstSecondThird()`<br>
 
-## Other Misc Naming
+# Other Misc Naming
 Class names should be prefixed with `C`<br>
 Struct names should be prefixed with `S`<br>
 Enum names should be prefixed with `E`<br>
