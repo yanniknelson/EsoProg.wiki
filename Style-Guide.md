@@ -1,4 +1,4 @@
-This document lays out the styles to be used when contributing to this project. Pull requests must adhere to these styles or they will not be accepted.
+This document lays out the styles to be used when contributing to this project. Pull requests must adhere to these styles or they will not be accepted.<br>
 
 # Variable Naming
 Member variables must be prefixed with `m_`<br>
@@ -7,7 +7,6 @@ Reference variables must be prefixed with `r`<br>
 
 A member variable of type reference should have the prefix `m_rName`<br>
 A member variable of type pointer should have the prefix `m_pName`<br>
-(note that if you have variables of these types your commits would be sent back to rework, this is for illustration purposes)<br>
 
 The first letter of all variable names should be lowercase, and any subsequent words in the name should have a capitalised first letter (Cammel case)<br>
 e.g. `firstSecondThird`<br>
@@ -34,14 +33,12 @@ if ((condition1 && condition2)
 ```
 You should apply these rules similarly to function calls, though if a function call becomes sufficiently long, the parameters should be turned into a struct.
 
+The maximum line length is 80 characters.
+
 # Indentation
 New scopes must always have their indent level increased.<br>
-Indent level must use **Tab** characters for the start of line, but after code has been written white space must be **Space** characters e.g.<br>
-```
-<tab>int a   = 3;
-<tab>int abc = 3;
-<tab>int ab  = 3;
-```
+All whitespace should consist of spaces.<br>
+All indent level is **4 spaces**.<br>
 
 # Curly Brackets
 Curly brackets should always be on new lines with 2 exceptions:<br>
