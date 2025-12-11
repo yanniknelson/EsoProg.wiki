@@ -2,25 +2,29 @@ This document lays out the styles to be used when contributing to this project. 
 
 # Variable Naming
 Member variables must be prefixed with `m_`<br>
+Static member variables must be prefixed with `s_`<br>
+Local static member variables must be prefixed with `s`<br>
 Pointer variables must be prefixed with `p`<br>
 Reference variables must be prefixed with `r`<br>
 
 A member variable of type reference should have the prefix `m_rName`<br>
 A member variable of type pointer should have the prefix `m_pName`<br>
 
-The first letter of all variable names should be lowercase, and any subsequent words in the name should have a capitalised first letter (Cammel case)<br>
-e.g. `firstSecondThird`<br>
+The first letter of all variable names should be lowercase, and any subsequent words in the name should have a capitalised first letter (Cammel case) e.g. <br>&nbsp;`firstSecondThird`<br>
 
 Boolean variables should be prefixed with `is` or `can`, which ever makes the most sense<br>
 
 # Function Naming
-Function names should have all words capitalised e.g. `FirstSecondThird()`<br>
+Function names should have all words capitalised e.g.<br>
+`FirstSecondThird()`<br>
 
 # Other Misc Naming
-Class names should be prefixed with `C`<br>
+Interface names should be prefixed with `I` e.g. `ITokeniser`<br>
+Class names should be prefixed with `C` e.g. `CTokeniser`<br>
 Struct names should be prefixed with `S`<br>
 Enum names should be prefixed with `E`<br>
 Aliase names should be prefixed with `T`<br>
+Pointer aliases/types should end with the suffic `Ptr` e.g. `TLogManangerPtr`
 
 # Line Length
 Try to maintain reasonable line length, if a line becomes too long but the expression can't be split into const variables and re-combined you should break the expression onto a new line at a reasonable point and increase its indentation level, subsequent breaks need not increase indentation again except for readability (at the writer's discretion) e.g.<br>
@@ -38,7 +42,7 @@ The maximum line length is 80 characters.
 # Indentation
 New scopes must always have their indent level increased.<br>
 All whitespace should consist of spaces.<br>
-All indent level is **4 spaces**.<br>
+All indent level are **4 spaces**.<br>
 
 # Curly Brackets
 Curly brackets should always be on new lines with 2 exceptions:<br>
@@ -53,7 +57,7 @@ case (case1):
    break;
 }
 case (case2): [[fallthrough]];
-case (case2):
+case (case3):
 {
    action;
 }
@@ -79,7 +83,7 @@ External project library headers refers to headers from other libraries in the s
 Any section with more than one include should be in alphabetical order.<br>
 Each include should be followed by a comment with a list objects the header was included for e.g.<br>
 `<ITokeniser.h> // for ITokensier`<br>
-All of these comments should be spaced to align using **space** characters **not tabs**<br>
+All of these comments should be spaced to align using **space** characters<br>
 
 # Macros
 Macro definitions should be placed immediately after includes<br>
