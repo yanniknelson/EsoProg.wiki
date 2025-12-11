@@ -10,13 +10,12 @@ Reference variables must be prefixed with `r`<br>
 A member variable of type reference should have the prefix `m_rName`<br>
 A member variable of type pointer should have the prefix `m_pName`<br>
 
-The first letter of all variable names should be lowercase, and any subsequent words in the name should have a capitalised first letter (Cammel case) e.g. <br>&nbsp;`firstSecondThird`<br>
+The first letter of all variable names should be lowercase, and any subsequent words in the name should have a capitalised first letter (Cammel case) e.g. `firstSecondThird`<br>
 
 Boolean variables should be prefixed with `is` or `can`, which ever makes the most sense<br>
 
 # Function Naming
-Function names should have all words capitalised e.g.<br>
-`FirstSecondThird()`<br>
+Function names should have all words capitalised e.g. `FirstSecondThird()`<br>
 
 # Other Misc Naming
 Interface names should be prefixed with `I` e.g. `ITokeniser`<br>
@@ -81,8 +80,7 @@ The includes at the top of header files should be ordered and spaced as such<br>
 ```
 External project library headers refers to headers from other libraries in the solution <br>
 Any section with more than one include should be in alphabetical order.<br>
-Each include should be followed by a comment with a list objects the header was included for e.g.<br>
-`<ITokeniser.h> // for ITokensier`<br>
+Each include should be followed by a comment with a list objects the header was included for e.g. `<ITokeniser.h> // for ITokensier`<br>
 All of these comments should be spaced to align using **space** characters<br>
 
 # Macros
@@ -97,8 +95,7 @@ Similar rules apply to namespaces
 
 # Forward Declarations
 Forward declarations should be placed immediately after macros.<br>
-If the forward declaration requires namespaces they should be on a single line e.g.<br>
-`namespace a { namespace b { struct SExample; }}`<br>
+If the forward declaration requires namespaces they should be on a single line e.g. `namespace a { namespace b { struct SExample; }}`<br>
 
 # Constructors
 If you have more than one member initialiser on a constructor, they should be placed on independent lines for readability:<br>
