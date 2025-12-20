@@ -29,7 +29,7 @@ Pointer aliases/types should end with the suffic `Ptr` e.g. `TLogManangerPtr`
 Try to maintain reasonable line length, if a line becomes too long but the expression can't be split into const variables and re-combined you should break the expression onto a new line at a reasonable point and increase its indentation level, subsequent breaks need not increase indentation again except for readability (at the writer's discretion) e.g.<br>
 `if ((condition1 && condition2) && (condition3 || condition4) || (condition5 || condition6))`<br>
 should become<br>
-```
+```cpp
 if ((condition1 && condition2)
    && (condition3 || condition4)
    || (condition5 || condition6))`
@@ -47,7 +47,7 @@ All indent level are **4 spaces**.<br>
 Curly brackets should always be on new lines with 2 exceptions:<br>
 1. Very short function implementations in header files.<br>
 2. Switch case statements should be of the form:<br>
-```
+```cpp
 switch (value):
 {
 case (case1):
@@ -67,9 +67,51 @@ default:
 }
 ```
 
+# Namespaces
+Nested namespaces should be concatenated as far as possible e.g.
+```cpp
+namespace Outer
+{
+    namespace Inner
+    {
+        namespace Details
+        {
+            void foo();
+        }
+    }
+}
+```
+should be
+
+```cpp
+namespace Outer::Inner::Details
+{
+    void foo();
+}
+```
+with the exception of non empty namespaces or namespaces with multiple child namespaces inside:
+```cpp
+namespace Outer
+{
+    namespace Inner1
+    {
+        void Foo();
+        namespace Sub1
+        {
+            ...
+        }
+    }
+
+    namespace Inner2::Sub2
+    {
+        ...
+    }
+}
+```
+
 # Include Ordering
 The includes at the top of header files should be ordered and spaced as such<br>
-```
+```cpp
 #include "header for this cpp.h"
 
 #include "headers from this project.h"         // for <list of Struct/Class/Enum/Macro in this header that we are including this header for>
@@ -86,7 +128,7 @@ All of these comments should be spaced to align using **space** characters<br>
 # Macros
 Macro definitions should be placed immediately after includes<br>
 if a `#define` has a matching `#undef`, the undef should comment the defintion being removed as such:<br>
-```
+```cpp
 #define MACRO
     code
 #undef // ~MACRO
@@ -95,11 +137,14 @@ Similar rules apply to namespaces
 
 # Forward Declarations
 Forward declarations should be placed immediately after macros.<br>
-If the forward declaration requires namespaces they should be on a single line e.g. `namespace a { namespace b { struct SExample; }}`<br>
+If the forward declaration requires namespaces they should be on a single line e.g.
+```cpp
+namespace a { namespace b { struct SExample; }}
+```
 
 # Constructors
 If you have more than one member initialiser on a constructor, they should be placed on independent lines for readability:<br>
-```
+```cpp
 Class(int var1, int var2, int var3)
     : m_mem1(var1)
     , m_mem2(var2)
